@@ -1,0 +1,9 @@
+{
+	"id": "inline-code-copy",
+	"name": "Inline Code Copy",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.0",
+	"description": "Adds a compact hover copy button to inline code in Reading View and Live Preview.",
+	"author": "Samin Sohag",
+	"isDesktopOnly": false
+}

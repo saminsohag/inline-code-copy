@@ -1,0 +1,62 @@
+.inline-code-copy-wrap {
+	position: relative;
+	display: inline-block;
+	vertical-align: baseline;
+}
+
+.inline-code-copy-wrap .inline-code-copy-btn {
+	position: absolute;
+	top: 50%;
+	right: 4px;
+	transform: translateY(-50%);
+	width: 22px;
+	height: 22px;
+	border: none;
+	border-radius: 6px;
+	line-height: 1;
+	padding: 0;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	background: var(--background-modifier-border);
+	color: var(--text-muted);
+	cursor: pointer;
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 80ms ease-in-out, background-color 120ms ease-in-out;
+}
+
+.inline-code-copy-wrap:hover .inline-code-copy-btn,
+.inline-code-copy-wrap:focus-within .inline-code-copy-btn {
+	opacity: 1;
+	pointer-events: auto;
+}
+
+.inline-code-copy-wrap .inline-code-copy-btn:hover,
+.inline-code-copy-wrap .inline-code-copy-btn:focus-visible {
+	background: var(--interactive-accent);
+	color: var(--text-on-accent);
+}
+
+.inline-code-copy-wrap .inline-code-copy-btn.is-copied {
+	background: var(--interactive-success, var(--color-green));
+	color: var(--text-on-accent);
+}
+
+.inline-code-copy-wrap .inline-code-copy-icon {
+	width: 14px;
+	height: 14px;
+}
+
+@media (hover: none) and (pointer: coarse) {
+	.inline-code-copy-wrap .inline-code-copy-btn {
+		opacity: 0.9;
+		pointer-events: auto;
+	}
+}
+
+@media print {
+	.inline-code-copy-wrap .inline-code-copy-btn {
+		display: none !important;
+	}
+}
